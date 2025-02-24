@@ -1,5 +1,5 @@
 Clips:
-User can view clips of combos
+User can view clips of combos* 
 User can upload their own clips for combos
 User can edit a clip of their combo
 User can delete their combo
