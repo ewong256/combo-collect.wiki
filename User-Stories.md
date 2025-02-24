@@ -1,4 +1,17 @@
  # User Stories
+## Users Feature
+### Sign Up / Login
+As a signed out user there should be a clear location where a user can sign up or login to the app.
+
+Acceptance Criteria:
+Users are clearly able to find and use login / signup features when logged out.
+
+### Signed In
+As a signed in user there should be a clear location where the user can access uploaded clips and collections.
+
+Acceptance Criteria:
+Locations where clips and collections can be accessed and interacted with are clear and user friendly.
+
 ##  Clips Feature
 ###  View Clips of Combos
 As a user, I want to browse available combo clips so that I can watch different combos and learn from them.
